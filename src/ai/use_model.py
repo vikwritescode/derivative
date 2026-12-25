@@ -26,6 +26,6 @@ def classify(info_slide: str, motion: str, request: Request):
     pred = clf.predict_proba(X)[0]
     
     # Convert back to category names
-    categories = mlb.classes_[pred >= 0.3].tolist()
+    categories = mlb.classes_[pred >= 0.8].tolist()
     
     return categories
